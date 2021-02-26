@@ -12,3 +12,5 @@ Install the ZenHub Chrome extension to view the Product Backlog.
 [Download the full Story Board](https://github.com/CMPUT301W21T06/CrowdFly/files/6047117/Group.19.1.pdf)
 
 
+### UML
+![CMPUT301Project - Page 1](https://user-images.githubusercontent.com/20119061/109253542-43794280-77ad-11eb-9545-2c4578038989.png)
