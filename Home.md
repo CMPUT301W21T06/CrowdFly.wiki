@@ -5,6 +5,10 @@ Welcome to the CrowdFly wiki!
 Install the ZenHub Chrome extension to view the Product Backlog.
 [Download Link](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd)
 
+The extension reveals another tab with the organized Product backlog
+![image](https://user-images.githubusercontent.com/20119061/109253705-93f0a000-77ad-11eb-929a-164ff0f98e29.png)
+
+
 ### Story Board
 
 ![Group 19 (1)](https://user-images.githubusercontent.com/20119061/109248347-dc569080-77a2-11eb-8b74-561fad476de0.png)
