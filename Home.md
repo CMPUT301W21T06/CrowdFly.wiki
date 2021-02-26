@@ -17,4 +17,5 @@ The extension reveals another tab with the organized Product backlog
 
 
 ### UML
-![CMPUT301Project - Page 1](https://user-images.githubusercontent.com/20119061/109253542-43794280-77ad-11eb-9545-2c4578038989.png)
+![CMPUT301Project - Page 1](https://user-images.githubusercontent.com/20119061/109351643-d4e0c700-7836-11eb-87c9-26e45f64c024.png)
+
