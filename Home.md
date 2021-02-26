@@ -7,4 +7,4 @@ Install the ZenHub Chrome extension to view the Product Backlog.
 
 ### UML
 
-// TODO Insert image here. Links not allowed
+
