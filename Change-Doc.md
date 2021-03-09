@@ -1,3 +1,16 @@
+Tuesday, March 9 2021 (Project Part 3) - Abdullah and Jin's work session 
+
+List of changes: 
+Figma: 
+- We realized it would be easier to implement the "trial type" feature within the addTrial activity 
+   - reason: more streamline logic 
+- also added cancel button in add trial and the fragments 
+
+Code: 
+
+
+
+
 Wednesday, March 3 2021 (Project Part 3) 
 
 List of Changes:
