@@ -5,6 +5,7 @@ Figma:
 - We realized it would be easier to implement the "trial type" feature within the addTrial activity 
    - reason: more streamline logic 
 - also added cancel button in add trial and the fragments 
+- changed the binomial trial fragment to represent our current layout
 
 Code: 
 
