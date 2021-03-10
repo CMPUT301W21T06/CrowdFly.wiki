@@ -8,7 +8,7 @@ Figma:
 - changed the binomial trial fragment to represent our current layout
 
 Code: 
-
+-figured out how to implement fragments for the bin trials 
 
 
 
