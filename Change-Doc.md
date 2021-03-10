@@ -9,7 +9,7 @@ Figma:
 
 Code: 
 -figured out how to implement fragments for the bin trials 
-
+- added view question log activity, and question log activity layout
 
 
 Wednesday, March 3 2021 (Project Part 3) 
