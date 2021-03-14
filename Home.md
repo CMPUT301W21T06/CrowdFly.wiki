@@ -1,5 +1,12 @@
 Welcome to the CrowdFly wiki!
 
+### Team Members:
+* Jin Lee - jl6
+* Wonbin Jeong - wonbin
+* Adam Elamy - elamy1
+* Haris Haris - mharis2
+* Qasim Khawaja - khawaja
+* Abdullah Abdullah - mu6
 
 ### Product Backlog Instructions
 Install the ZenHub Chrome extension to view the Product Backlog.
