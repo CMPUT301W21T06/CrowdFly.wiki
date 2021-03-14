@@ -1,12 +1,19 @@
 Welcome to the CrowdFly wiki!
 
-### Team Members:
+## Team Members:
+
+***
+
 * Jin Lee - jl6
 * Wonbin Jeong - wonbin
 * Adam Elamy - elamy1
 * Haris Haris - mharis2
 * Qasim Khawaja - khawaja
 * Abdullah Abdullah - mu6
+
+Project Part 2
+
+***
 
 ### Product Backlog Instructions
 Install the ZenHub Chrome extension to view the Product Backlog.
@@ -25,4 +32,13 @@ The extension reveals another tab with the organized Product backlog
 
 ### UML
 ![CMPUT301Project - Page 1](https://user-images.githubusercontent.com/20119061/109351643-d4e0c700-7836-11eb-87c9-26e45f64c024.png)
+
+Project Part 3
+
+***
+
+Project Part 4
+
+***
+
 
