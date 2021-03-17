@@ -1,0 +1,1 @@
+[DB Design:](https://lucid.app/lucidchart/ba046fa6-99fb-46a1-9dde-95a8fc102abe/edit?existing=1&token=aeb2c944f8e4e6497dd00422eaff0a4c918e8ddb-eml%3Djl6%2540ualberta.ca%26ts%3D1615783899539%26uid%3D154295006&docId=ba046fa6-99fb-46a1-9dde-95a8fc102abe&shared=true&page=0_0#)
