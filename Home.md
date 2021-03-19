@@ -9,7 +9,7 @@
 * Qasim Khawaja - khawaja
 * Abdullah Abdullah - mu6
 
-## Project Part 2
+## Project Part 2 Deliverables
 
 ### Story Board
 
@@ -30,12 +30,12 @@ _Old version_
 ![CMPUT301Project - Page 1](https://user-images.githubusercontent.com/20119061/109351643-d4e0c700-7836-11eb-87c9-26e45f64c024.png)
 
 
-## Project Part 3
+## Project Part 3 Deliverables
 **Updated UML diagram** need to put here!!!
 ![Use Case Diagram](https://user-images.githubusercontent.com/36820333/111541823-9142f400-8736-11eb-8489-f7bbb4fdaff4.png)
 
 
-## Project Part 4
+## Project Part 4 Deliverables
 
 
 
