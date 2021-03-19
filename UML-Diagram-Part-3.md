@@ -1,6 +1,6 @@
 **UML DIAGRAM**
 
-![CMPUT301Project - PROJECT_PART_3.pdf](https://github.com/CMPUT301W21T06/CrowdFly/files/6174124/CMPUT301Project.-.PROJECT_PART_3.pdf)
+![CMPUT301Project - PROJECT_PART_3](https://user-images.githubusercontent.com/36820333/111844230-3a6d2400-88c8-11eb-8f95-865a8840a14c.png)
 
 * [link to full UML](https://lucid.app/lucidchart/1c9a25a8-bfba-4619-8ea3-ecdb4896ad85/edit?shared=true&page=0_0#?folder_id=home&browser=icon)
 
