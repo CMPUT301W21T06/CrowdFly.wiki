@@ -22,7 +22,6 @@
 * Sprint Planning and Reviews
 * [UML Diagram](https://github.com/CMPUT301W21T06/CrowdFly/wiki/UML-Diagram-Part-3)
 * Product Backlog
-* Storyboard Sequences
 * User Interface Mockups
 * TA Feedback
 * JavaDoc
