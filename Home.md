@@ -26,9 +26,7 @@
 * User Interface Mockups
 * TA Feedback
 * JavaDoc
-
-**Updated UML diagram** need to put here!!!
-![Use Case Diagram](https://user-images.githubusercontent.com/36820333/111541823-9142f400-8736-11eb-8489-f7bbb4fdaff4.png)
+* [Use Case Diagram](https://github.com/CMPUT301W21T06/CrowdFly/wiki/Use-Case-Diagram-Part-3)
 
 
 ## Project Part 4 Deliverables
