@@ -20,7 +20,7 @@
 
 * [Work Distribution](https://github.com/CMPUT301W21T06/CrowdFly/wiki/Part-3-Work-Distribution)
 * [Sprint Planning and Reviews](https://docs.google.com/document/d/1BP_wZHdfkMGVlCYf_L2r6PM3ckhIxCO3wFBTuX4hjLo/edit)
-* [UML Diagram](https://github.com/CMPUT301W21T06/CrowdFly/wiki/UML-Diagram-Part-3)
+* [Object-Oriented Design](https://github.com/CMPUT301W21T06/CrowdFly/wiki/UML-Diagram-Part-3)
 * [Product Backlog](https://github.com/CMPUT301W21T06/CrowdFly/projects/1)
 * [User Interface Mockups](https://github.com/CMPUT301W21T06/CrowdFly/wiki/User-Interface-Mockups-Part-3)
 * [TA Feedback](https://github.com/CMPUT301W21T06/CrowdFly/wiki/TA-Feedback-Part-3)
