@@ -14,6 +14,9 @@ Qasim
 - Completed User stories.
 
 Wonbin 
+- Set up the product backlog on Zenhub, but it has now moved to the Scrum Board
+- Worked on and reviewed UML diagrams 
+- Initialized the basic layout of the Storyboards with Jin, and later put everything together with the group
 
 Abdullah 
 * Worked on converting UML Classes to Java Code
