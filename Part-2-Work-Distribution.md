@@ -4,6 +4,9 @@ Jin
 - Started the product backlog on Zenhub which we later needed to move to the Scrum Board
 
 Haris
+- Worked on UI pages for QR Codes
+- Worked on and reviewed UML classes/diagrams
+- Worked with Qasim and Abdullah to complete User stories
 
 Qasim 
 - Worked on UI pages for Questions
