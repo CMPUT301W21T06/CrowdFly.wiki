@@ -7,6 +7,7 @@
 **Qasim**
 
 **Jin**
+* Worked on implementing Trials within experiments with Abdullah. I focused on adding add, delete, edit features for trials. I also made sure there was sufficient connectivity between Trials and the Firestore DB. I wrote Javadoc and provided sufficient unit and intent testing. 
 
 **Abdullah**
 
