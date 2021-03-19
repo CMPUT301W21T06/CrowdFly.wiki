@@ -19,12 +19,12 @@
 ## Project Part 3 Deliverables
 
 * [Work Distribution](https://github.com/CMPUT301W21T06/CrowdFly/wiki/Part-3-Work-Distribution)
-* Sprint Planning and Reviews
+* [Sprint Planning and Reviews](https://docs.google.com/document/d/1BP_wZHdfkMGVlCYf_L2r6PM3ckhIxCO3wFBTuX4hjLo/edit)
 * [UML Diagram](https://github.com/CMPUT301W21T06/CrowdFly/wiki/UML-Diagram-Part-3)
-* Product Backlog
-* User Interface Mockups
-* TA Feedback
-* JavaDoc
+* [Product Backlog](https://github.com/CMPUT301W21T06/CrowdFly/projects/1)
+* [User Interface Mockups]()
+* [TA Feedback](https://github.com/CMPUT301W21T06/CrowdFly/wiki/TA-Feedback-Part-3)
+* [JavaDoc]()
 * [Use Case Diagram](https://github.com/CMPUT301W21T06/CrowdFly/wiki/Use-Case-Diagram-Part-3)
 
 
