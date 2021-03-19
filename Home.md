@@ -10,25 +10,10 @@
 * Abdullah Abdullah - mu6
 
 ## Project Part 2 Deliverables
-
-### Story Board
-
-_Updated: Mon March 15, 2021_
-![image](https://user-images.githubusercontent.com/20119061/111106047-2480fb80-8576-11eb-87c1-ee744b25615c.png)
-
-[Download the full Story Board](https://github.com/CMPUT301W21T06/CrowdFly/files/6138939/Group.18.pdf)
-
-
-_Old version_
-![Group 19 (1)](https://user-images.githubusercontent.com/20119061/109248347-dc569080-77a2-11eb-8b74-561fad476de0.png)
-
-[Download the full Story Board](https://github.com/CMPUT301W21T06/CrowdFly/files/6047117/Group.19.1.pdf)
-
-***
-
-### UML
-![CMPUT301Project - Page 1](https://user-images.githubusercontent.com/20119061/109351643-d4e0c700-7836-11eb-87c9-26e45f64c024.png)
-
+![UML Diagram](https://github.com/CMPUT301W21T06/CrowdFly/wiki/UML-Diagram-Part-2)
+![User Interface Mockup] (https://github.com/CMPUT301W21T06/CrowdFly/wiki/User-Interface-Mockups-Part-2)
+![Work Distribution] (https://github.com/CMPUT301W21T06/CrowdFly/wiki/Part-2-Work-Distribution)
+![User Stories] (https://github.com/CMPUT301W21T06/CrowdFly/wiki/User-Stories)
 
 ## Project Part 3 Deliverables
 **Updated UML diagram** need to put here!!!
