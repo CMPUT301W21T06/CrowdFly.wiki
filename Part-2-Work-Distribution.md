@@ -16,8 +16,8 @@ Abdullah
 * Worked on converting UML Classes to Java Code
 * Completed User stories
 * Made a design document for all the user stories, extended each user story and gave it a why.
-Adam 
 
+Adam 
 * Did UML
 * Added to Figma
 * Reviewed backlog
