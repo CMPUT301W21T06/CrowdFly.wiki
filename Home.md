@@ -10,10 +10,10 @@
 * Abdullah Abdullah - mu6
 
 ## Project Part 2 Deliverables
-* UML Diagram (https://github.com/CMPUT301W21T06/CrowdFly/wiki/UML-Diagram-Part-2)
-* User Interface Mockup (https://github.com/CMPUT301W21T06/CrowdFly/wiki/User-Interface-Mockups-Part-2)
-* Work Distribution (https://github.com/CMPUT301W21T06/CrowdFly/wiki/Part-2-Work-Distribution)
-* User Stories (https://github.com/CMPUT301W21T06/CrowdFly/wiki/User-Stories)
+* [UML Diagram](https://github.com/CMPUT301W21T06/CrowdFly/wiki/UML-Diagram-Part-2)
+* [User Interface Mockup](https://github.com/CMPUT301W21T06/CrowdFly/wiki/User-Interface-Mockups-Part-2)
+* [Work Distribution](https://github.com/CMPUT301W21T06/CrowdFly/wiki/Part-2-Work-Distribution)
+* [User Stories](https://github.com/CMPUT301W21T06/CrowdFly/wiki/User-Stories)
 
 ## Project Part 3 Deliverables
 
