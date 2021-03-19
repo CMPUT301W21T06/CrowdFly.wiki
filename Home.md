@@ -14,6 +14,7 @@
 * [User Interface Mockup](https://github.com/CMPUT301W21T06/CrowdFly/wiki/User-Interface-Mockups-Part-2)
 * [Work Distribution](https://github.com/CMPUT301W21T06/CrowdFly/wiki/Part-2-Work-Distribution)
 * [User Stories](https://github.com/CMPUT301W21T06/CrowdFly/wiki/User-Stories)
+* [TA Feedback](https://github.com/CMPUT301W21T06/CrowdFly/wiki/TA-Feedback-Part-2)
 
 ## Project Part 3 Deliverables
 
