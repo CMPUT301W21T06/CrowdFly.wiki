@@ -3,6 +3,7 @@
 * Worked on implementing Experiments class with Wonbin, my focus was more towards the UI design and acitivity screens for Experiments i.e. .xml Files, onClick listeners, Experiments logic etc..
 * Implemented delete functionality for Experiments
 * Implemented error handling for users i.e. worked on making illegal values *illegal*
+* Worked on adding to and refactoring UML for Project Part 3
 
 **Qasim**
 * Worked on User Profile stories
