@@ -5,6 +5,15 @@
 * (TODO: intent testing, experiment testing etc...)
 
 **Qasim**
+* Worked on User Profile stories
+>* #13
+>* #14
+>* #15
+>* Part of #18
+* Set up Firebase /Firestore Connection
+* Set up Github actions for building app and running unit test
+* Helped review PRs
+* Javadocs
 
 **Jin**
 * Worked on implementing Trials within experiments with Abdullah. I focused on adding add, delete, edit features for trials. I also made sure there was sufficient connectivity between Trials and the Firestore DB. I wrote Javadoc and provided sufficient unit and intent testing. Made revisions to the way user information was being passed to Trials.
