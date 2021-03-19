@@ -6,10 +6,10 @@
 
 **Qasim**
 * Worked on User Profile stories
->* #13
->* #14
->* #15
->* Part of #18
+>* https://github.com/CMPUT301W21T06/CrowdFly/issues/13
+>* https://github.com/CMPUT301W21T06/CrowdFly/issues/14
+>* https://github.com/CMPUT301W21T06/CrowdFly/issues/15
+>* https://github.com/CMPUT301W21T06/CrowdFly/issues/18
 * Set up Firebase /Firestore Connection
 * Set up Github actions for building app and running unit test
 * Helped review PRs
