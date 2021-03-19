@@ -12,3 +12,7 @@ Wonbin
 Abdullah 
 
 Adam 
+
+* Did UML
+* Added to Figma
+* Reviewed backlog
