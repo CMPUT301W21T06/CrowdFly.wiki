@@ -24,7 +24,7 @@
 * [Product Backlog](https://github.com/CMPUT301W21T06/CrowdFly/projects/1)
 * [User Interface Mockups](https://github.com/CMPUT301W21T06/CrowdFly/wiki/User-Interface-Mockups-Part-3)
 * [TA Feedback](https://github.com/CMPUT301W21T06/CrowdFly/wiki/TA-Feedback-Part-3)
-* [JavaDoc]()
+* [JavaDoc](https://cmput301w21t06.github.io/CrowdFly/)
 * [Use Case Diagram](https://github.com/CMPUT301W21T06/CrowdFly/wiki/Use-Case-Diagram-Part-3)
 
 
