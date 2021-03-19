@@ -20,7 +20,7 @@
 
 * [Work Distribution](https://github.com/CMPUT301W21T06/CrowdFly/wiki/Part-3-Work-Distribution)
 * Sprint Planning and Reviews
-* UML Diagram
+* [UML Diagram](https://github.com/CMPUT301W21T06/CrowdFly/wiki/UML-Diagram-Part-3)
 * Product Backlog
 * Storyboard Sequences
 * User Interface Mockups
