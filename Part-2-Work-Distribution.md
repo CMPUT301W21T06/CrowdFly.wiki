@@ -6,6 +6,9 @@ Jin
 Haris
 
 Qasim 
+- Worked on UI pages for Questions
+- Worked on UML classes
+- Completed User stories.
 
 Wonbin 
 
