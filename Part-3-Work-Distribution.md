@@ -19,6 +19,7 @@
 * Worked on implementing Trials within experiments with Abdullah. I focused on adding add, delete, edit features for trials. I also made sure there was sufficient connectivity between Trials and the Firestore DB. I wrote Javadoc and provided sufficient unit and intent testing. Made revisions to the way user information was being passed to Trials.
 
 **Abdullah**
+* Worked on implementing Trial within experiments with Jin. Refactored All Experiment Trials, as well as refactored some part of the CrowdFlyFireStore class that read trial information and funneled it into the trialLog class. Reworked Trial Adapter to show trial information. Setup the Code Base in MVC Format, separated and labeled Models, Views, Controllers Directories. Helped rework the database design. Updated the UML.
 
 **Wonbin**
 * Implemented Experiments class and UI with Muhammad
