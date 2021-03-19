@@ -19,3 +19,7 @@
 * Added Intent & Unit Testing for ExperimentLog, Experiment, and ViewExperiment/AddExperiment Activities
 
 **Adam** 
+* Cleaned up the UI
+* Looked for bugs in application
+* Implemented user profile and search for user 
+* Added JavaDocs
