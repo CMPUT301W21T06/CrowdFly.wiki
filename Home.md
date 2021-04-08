@@ -30,7 +30,7 @@
 
 ## Project Part 4 Deliverables
 
-* [Work Distribution]()
+* [Work Distribution](https://github.com/CMPUT301W21T06/CrowdFly/wiki/Part-4-Work-Distribution)
 * [Sprint Planning and Reviews]()
 * [Object-Oriented Design]()
 * [Product Backlog](https://github.com/CMPUT301W21T06/CrowdFly/projects/1)
