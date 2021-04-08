@@ -1,6 +1,6 @@
 ### Sprint Planning and Reviews:
 * Comment: There's no access to check it
-* Response: N/A
+* Response: Changed access specifications to allow for TA to access Sprint Planning an Reviews
 
 ### User Interface Mockups Part:
 * Comment: Didn't like the way you did. Check that repo, which I gave you and follow that
