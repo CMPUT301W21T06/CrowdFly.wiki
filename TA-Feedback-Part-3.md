@@ -8,4 +8,4 @@
 
 ### JavaDoc
 * Comment: All classes are should be showed. Instead 404 error is showing now. These should be solved
-* Response: N/A
+* Response: Issues with the JavaDocs have been resolved 404 error is no longer showing
