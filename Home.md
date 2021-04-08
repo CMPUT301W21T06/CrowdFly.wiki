@@ -33,7 +33,7 @@
 * [Work Distribution]()
 * [Sprint Planning and Reviews]()
 * [Object-Oriented Design]()
-* [Product Backlog]()
+* [Product Backlog](https://github.com/CMPUT301W21T06/CrowdFly/projects/1)
 * [User Interface Mockups]()
 * [TA Feedback]()
 * [JavaDoc]()
