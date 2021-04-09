@@ -4,6 +4,7 @@
 
 **Jin**
 * UI/UX Designer
+* I was in charge of the overall UI and UX portion of the project. I focused on designing features to better integrate with the application. Some of them included a working hamburger menu, splash screen, icon, logo, and overall layouts. I  also worked with my team to properly implement the publish and unpublish feature. I was also in charge of redoing the UI mockup in accordance with the TA's feedback. 
 
 **Abdullah**
 * Project Manager
