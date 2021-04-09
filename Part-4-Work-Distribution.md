@@ -1,4 +1,9 @@
 **Muhammad**
+* Implemented Statistics portion of the project
+* Worked on User stories: 
+  * 01.06.01 - "see histograms" 
+  * 01.09.01 - "observe statistics about current trials" 
+  * 01.07.01 - "see plots of the results over time"
 
 **Qasim**
 
