@@ -26,3 +26,7 @@
 
 **Adam** 
 
+* Implemented search functionality
+* Implemented region storage, enforcement and viewing (with maps) - all of issue 6
+* Added java docs
+* Refactored almost all, if not all of the database code
