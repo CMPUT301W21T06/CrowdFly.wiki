@@ -39,6 +39,7 @@
 * [JavaDoc](https://cmput301w21t06.github.io/CrowdFly/)
 * [Use Case Diagram]()
 * [Storyboards](https://github.com/CMPUT301W21T06/CrowdFly/wiki/Storyboard-Sequences)
+* [Github Pull Request Documentation](https://docs.google.com/document/d/1mLaxhJJ8d1km2c34JKxEt59ZBSSgmYznpJen-o6764I/edit)
 
 
 
