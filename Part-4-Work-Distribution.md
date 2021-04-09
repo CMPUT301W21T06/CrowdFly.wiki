@@ -19,6 +19,7 @@
 **Abdullah**
 * Project Manager
 * Primary Code Reviewer/Tester
+* Worked on US 01.02.01, 01.03.01
 
 **Wonbin**
 * Implemented the question and comments portion of the project, which include user stories US 02.01.01, US 02.21.01, US 02.03.01
