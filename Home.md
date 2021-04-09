@@ -35,7 +35,7 @@
 * [Object-Oriented Design](https://github.com/CMPUT301W21T06/CrowdFly/wiki/UML-Diagram-Part-4)
 * [Product Backlog](https://github.com/CMPUT301W21T06/CrowdFly/projects/1)
 * [User Interface Mockups](https://github.com/CMPUT301W21T06/CrowdFly/wiki/UI-Mockups-Part-4)
-* [TA Feedback]()
+* [TA Feedback](https://github.com/CMPUT301W21T06/CrowdFly/wiki/TA-Feedback)
 * [JavaDoc](https://cmput301w21t06.github.io/CrowdFly/)
 * [Storyboards](https://github.com/CMPUT301W21T06/CrowdFly/wiki/Storyboard-Sequences)
 * [Codebase of Prototype](https://github.com/CMPUT301W21T06/CrowdFly/tree/stagingv4/code/app/src/main/java/com/cmput301w21t06/crowdfly)
