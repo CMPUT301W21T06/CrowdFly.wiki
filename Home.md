@@ -38,7 +38,7 @@
 * [TA Feedback]()
 * [JavaDoc](https://cmput301w21t06.github.io/CrowdFly/)
 * [Use Case Diagram]()
-* [Storyboards]()
+* [Storyboards](https://github.com/CMPUT301W21T06/CrowdFly/wiki/Storyboard-Sequences)
 
 
 
