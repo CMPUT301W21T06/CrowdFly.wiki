@@ -16,6 +16,8 @@
 * Primary Code Reviewer/Tester
 
 **Wonbin**
+* Implemented the question and comments portion of the project, which include user stories US 02.01.01, US 02.21.01, US 02.03.01
+* Implemented unit and intent tests
 
 **Adam** 
 
