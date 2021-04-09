@@ -38,6 +38,7 @@
 * [TA Feedback]()
 * [JavaDoc](https://cmput301w21t06.github.io/CrowdFly/)
 * [Storyboards](https://github.com/CMPUT301W21T06/CrowdFly/wiki/Storyboard-Sequences)
+* [Codebase of Prototype](https://github.com/CMPUT301W21T06/CrowdFly/tree/stagingv4/code/app/src/main/java/com/cmput301w21t06/crowdfly)
 * [Github Pull Request Documentation](https://docs.google.com/document/d/1mLaxhJJ8d1km2c34JKxEt59ZBSSgmYznpJen-o6764I/edit)
 
 
