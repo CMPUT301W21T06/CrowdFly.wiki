@@ -6,6 +6,11 @@
   * 01.07.01 - "see plots of the results over time"
 
 **Qasim**
+* Implemented QR Stories for the project, helped in code reviews and created the CI/CD Pipeline
+
+  *  US 03.03.01 - Register Bar Code
+  *  US 03.02.01 - Scan QR Code
+  *  US 03.01.01 - Generate QR Code
 
 **Jin**
 * UI/UX Designer
