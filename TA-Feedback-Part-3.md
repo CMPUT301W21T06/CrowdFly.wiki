@@ -4,7 +4,7 @@
 
 ### User Interface Mockups Part:
 * Comment: Didn't like the way you did. Check that repo, which I gave you and follow that
-* Response: N/A
+* Response: Updated User Interface Mockups to reflect TA's standards and followed the given repos theme
 
 ### JavaDoc
 * Comment: All classes are should be showed. Instead 404 error is showing now. These should be solved
